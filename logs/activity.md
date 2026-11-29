@@ -437,3 +437,4 @@
 2026-11-28 18:41:10 — Optimised training loop
 2026-11-29 09:41:05 — Explored dataset features
 2026-11-29 14:40:01 — Optimised training loop
+2026-11-29 19:00:49 — Reviewed EDA findings
