@@ -435,3 +435,4 @@
 2026-11-28 09:39:00 — Tuned hyperparameters
 2026-11-28 14:39:31 — Updated data pipeline
 2026-11-28 18:41:10 — Optimised training loop
+2026-11-29 09:41:05 — Explored dataset features
