@@ -442,3 +442,4 @@
 2026-11-30 17:36:57 — Reviewed model performance metrics
 2026-11-30 23:55:25 — Explored new visualisation ideas
 2026-12-01 18:23:00 — Explored dataset features
+2026-12-02 00:35:16 — Optimised training loop
