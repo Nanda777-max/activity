@@ -460,3 +460,4 @@
 2026-12-07 17:43:46 — Explored dataset features
 2026-12-08 00:20:23 — Refactored data cleaning functions
 2026-12-08 12:38:49 — Benchmarked model against baseline
+2026-12-08 17:19:57 — Fixed data leakage issue
