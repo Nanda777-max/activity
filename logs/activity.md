@@ -496,3 +496,4 @@
 2026-12-19 11:09:23 — Updated feature engineering
 2026-12-19 15:41:32 — Updated feature engineering
 2026-12-20 07:25:41 — Validated predictions on test set
+2026-12-20 11:17:44 — Explored new visualisation ideas
