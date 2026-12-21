@@ -499,3 +499,4 @@
 2026-12-20 11:17:44 — Explored new visualisation ideas
 2026-12-20 15:57:07 — Fixed data leakage issue
 2026-12-21 08:11:09 — Reviewed EDA findings
+2026-12-21 13:41:35 — Ran cross validation tests
