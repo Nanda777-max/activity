@@ -498,3 +498,4 @@
 2026-12-20 07:25:41 — Validated predictions on test set
 2026-12-20 11:17:44 — Explored new visualisation ideas
 2026-12-20 15:57:07 — Fixed data leakage issue
+2026-12-21 08:11:09 — Reviewed EDA findings
