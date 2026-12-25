@@ -512,3 +512,4 @@
 2026-12-24 17:33:24 — Refactored data cleaning functions
 2026-12-25 08:23:17 — Tested model on new data
 2026-12-25 12:45:00 — Tested model on new data
+2026-12-25 17:29:44 — Investigated outliers in dataset
