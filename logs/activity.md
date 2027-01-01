@@ -533,3 +533,4 @@
 2026-12-31 18:26:00 — Optimised training loop
 2027-01-01 09:04:31 — Fixed data leakage issue
 2027-01-01 14:03:11 — Tested model on new data
+2027-01-01 18:44:26 — Ran cross validation tests
